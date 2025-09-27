@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electric Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="lang.js"></script>
+  <script defer src="script.js"></script>
+  <script defer src="resistor-colors.js"></script>
+</head>
+<body id="body">
+  <header>
+    <h1 id="title">Electric Calculator</h1>
+    <div class="controls">
+      <select id="language" onchange="changeLanguage()">
+        <option value="ar">العربية</option>
+        <option value="en" selected>English</option>
+        <option value="tr">Türkçe</option>
+      </select>
+      <button onclick="toggleDarkMode()">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Voltage Calculator -->
+    <section>
+      <h2 id="voltageTitle">Calculate Voltage</h2>
+      <input type="number" id="current" placeholder="Current (A)" />
+      <input type="number" id="resistance" placeholder="Resistance (Ω)" />
+      <button onclick="calculateVoltage()">Calculate</button>
+      <p id="voltageResult"></p>
+    </section>
+
+    <!-- Current Calculator -->
+    <section>
+      <h2 id="currentTitle">Calculate Current</h2>
+      <input type="number" id="voltage" placeholder="Voltage (V)" />
+      <input type="number" id="resistance2" placeholder="Resistance (Ω)" />
+      <button onclick="calculateCurrent()">Calculate</button>
+      <p id="currentResult"></p>
+    </section>
+
+    <!-- Resistance Calculator -->
+    <section>
+      <h2 id="resistanceTitle">Calculate Resistance</h2>
+      <input type="number" id="voltageR" placeholder="Voltage (V)" />
+      <input type="number" id="currentR" placeholder="Current (A)" />
+      <button onclick="calculateResistance()">Calculate</button>
+      <p id="resistanceResult"></p>
+    </section>
+
+    <!-- Resistor Color Code Calculator -->
+    <section>
+      <h2 id="colorTitle">Resistor Color Calculator</h2>
+      <select id="band1"></select>
+      <select id="band2"></select>
+      <select id="band3"></select>
+      <select id="band4"></select>
+      <button onclick="calculateColorResistance()">Calculate</button>
+      <p id="colorResult"></p>
+    </section>
+  </main>
+</body>
+</html>

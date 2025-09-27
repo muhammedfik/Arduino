@@ -1,0 +1,133 @@
+/* الأساسيات */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+  color: black;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+select, button, input {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  max-width: 300px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #0078D4;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* الأقسام */
+section {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+input, select {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* الوضع الليلي */
+.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+.dark-mode section {
+  background-color: #1e1e1e;
+  box-shadow: 0 2px 6px rgba(255,255,255,0.05);
+}
+
+.dark-mode input,
+.dark-mode select {
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+  border-color: #444;
+}
+
+.dark-mode button {
+  background-color: #0a84ff;
+}
+
+.dark-mode button:hover {
+  background-color: #0060d0;
+}
+
+/* استجابة للجوال */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+}
+
+  h1 {
+    font-size: 1.6rem;
+}
+
+  h2 {
+    font-size: 1.2rem;
+}
+
+  select, button, input {
+    font-size: 14px;
+    padding: 6px 10px;
+    max-width: 100%;
+}
+
+  section {
+    padding: 15px;
+}
+
+.controls {
+    flex-direction: column;
+    align-items: flex-start;
+}
+}
